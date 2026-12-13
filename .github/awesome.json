@@ -1,0 +1,14 @@
+{
+  "topic": "WordPress Themes",
+  "repo": "dreamr-design/awesome-wordpress-themes",
+  "tagline": "Free WordPress themes for blogs, businesses, portfolios, shops and more, each one checked.",
+  "scope": "It is a theme for WordPress that people can reuse for their own site.",
+  "accent": "C2410C",
+  "minStars": 10,
+  "maxInactiveMonths": 12,
+  "maintainer": {
+    "name": "Dreamr",
+    "url": "https://github.com/dreamr-design"
+  },
+  "heroAlt": "A wireframe drops into a machine and comes out as a finished website, joining a farm shop, a photo portfolio, a bakery blog and a game studio on a stand."
+}
