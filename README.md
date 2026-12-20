@@ -46,6 +46,7 @@ A theme gives you a finished website to start from: pick one, put in your own wo
 - [Frost](https://github.com/wpengine/frost) - Minimal block theme for agencies, with hero, portfolio and testimonial patterns.
 - [Go](https://github.com/godaddy-wordpress/go) - Small business site with several design styles and a choice of header and footer layouts.
 - [Lightning](https://github.com/vektor-inc/lightning) - Company site from Japan on Bootstrap that handles custom post types and their breadcrumbs.
+- [Merrow](https://github.com/dreamr-design/merrow-wordpress) - A luxury real estate brokerage: listings, services, fees.
 - [Neve](https://github.com/Codeinwp/neve) - Multipurpose base for small businesses and startups, with importable starter sites.
 - [Ollie](https://github.com/OllieWP/ollie) - Block theme with more than 50 ready sections and full pages, edited without code.
 - [Sage](https://github.com/roots/sage) - Developer starter for custom client sites, with Laravel Blade templates, Tailwind CSS and Vite.
@@ -64,8 +65,10 @@ A theme gives you a finished website to start from: pick one, put in your own wo
 
 ## Shops
 
+- [Anther](https://github.com/dreamr-design/anther-wordpress) - An editorial flower studio: weekly subscriptions, events, and workshops.
 - [LSX Design](https://github.com/lightspeedwp/lsx-design) - Block theme for WooCommerce stores that comes with a matching Figma design system.
 - [Storefront](https://github.com/woocommerce/storefront) - The WooCommerce team's own store theme, made to work with bookings, wishlists and subscriptions.
+- [Sublevel](https://github.com/dreamr-design/sublevel-wordpress) - A music sample site: sample packs for sale plus DJ tools; modern, sexy, sleek and simple.
 
 <!-- awesome:footer -->
 ## Contributing
