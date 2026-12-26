@@ -51,6 +51,7 @@ A theme gives you a finished website to start from: pick one, put in your own wo
 - [Ollie](https://github.com/OllieWP/ollie) - Block theme with more than 50 ready sections and full pages, edited without code.
 - [Otterlight](https://github.com/dreamr-design/otterlight-wordpress) - A modern dental clinic: calm, friendly, treatment plans.
 - [Sage](https://github.com/roots/sage) - Developer starter for custom client sites, with Laravel Blade templates, Tailwind CSS and Vite.
+- [Surgehall](https://github.com/dreamr-design/surgehall-wordpress) - A high-energy fitness studio: classes, coaching, memberships.
 - [TailPress](https://github.com/tailpress/tailpress) - Near-empty starter for building a custom site with Tailwind CSS in classic PHP templates.
 - [Tove](https://github.com/andersnoren/tove) - Colorful block theme for cafes and restaurants, with more than 40 block patterns.
 - [Understrap](https://github.com/understrap/understrap) - Starter that joins Underscores and Bootstrap, meant to be extended through a child theme.
